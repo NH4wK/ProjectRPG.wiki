@@ -10,6 +10,7 @@
 ## Game
 ![](https://i.imgur.com/XCQznRh.png)
 
+### Gameplay
 1a. Press **Attack** to Open Weapon Attack Panel
 
 ![](https://i.imgur.com/J6rGAgL.png)
