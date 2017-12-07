@@ -1,5 +1,5 @@
 ### Character Creation
-![](https://imgur.com/a/AAowe)
+![](https://i.imgur.com/yxy3e3x.png)
 
 1. Enter a Name for your character into the textbox.
 2. Press "Roll" to roll randomized stats for your character. (Stats are able to adjusted to +/- 2 of the rolled value.)
