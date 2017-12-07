@@ -21,8 +21,11 @@ All weapons have a set of four moves
 * A Medium to High Damage Move
 * A High Damage Move
 
+## Items
+### Types of Items
 
-## Drop System
+
+## Item Drop System
 -When an enemy is killed, items are dropped.
 * Chance to drop 1-3 Health Potions
 * Chance to drop 1-3 Mana Potions
