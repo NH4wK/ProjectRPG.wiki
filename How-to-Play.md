@@ -19,8 +19,13 @@
 
 1c. Press **Items** to **Open your Inventory**
 
+-Press Use to consume item.
+
+![](https://i.imgur.com/gy0mAvu.png)
+
 1d. Press **Retreat** to have a chance to flee your current enemy and face a new one.
 
+![](https://i.imgur.com/cjRGRL9.png)
 
 2. Fight/Battle Enemy after Enemy!
 
