@@ -9,6 +9,7 @@
 ![](https://i.imgur.com/XCQznRh.png)
 
 Player Status Panel
+
 ![](https://i.imgur.com/ZH1ChVf.png)
 
 
