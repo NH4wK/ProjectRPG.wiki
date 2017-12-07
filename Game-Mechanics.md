@@ -21,6 +21,8 @@ All weapons have a set of four moves
 * A Medium to High Damage Move
 * A High Damage Move
 
+Note: The Player and Enemies are given access to the same Weapon Pool
+
 ## Items
 ### Types of Items
 Health Potion
