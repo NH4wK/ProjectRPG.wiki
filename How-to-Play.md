@@ -6,3 +6,5 @@
 3. Press "Create" to proceed with the game.
 
 ### Game
+![](https://i.imgur.com/XCQznRh.png)
+
