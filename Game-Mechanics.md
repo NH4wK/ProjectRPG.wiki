@@ -1,4 +1,4 @@
-(As of 12/6/2017)
+(As of 12/7/2017)
 
 ## Weapon System
 ### Types of Weapons
