@@ -33,6 +33,8 @@
 
 -Every **10 Enemy Kills** opens up an option to face the **Boss**. When you beat the **Boss**, **you beat the game**.
 
+![](https://i.imgur.com/aGQhaMA.png)
+
 ![](https://i.imgur.com/YKFSmKr.png)
 
 ![](https://i.imgur.com/mxbJeXJ.png)
