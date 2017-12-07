@@ -10,7 +10,7 @@
 ## Game
 ![](https://i.imgur.com/XCQznRh.png)
 
-1a. Press **Attack **to Open Weapon Attack Panel
+1a. Press **Attack** to Open Weapon Attack Panel
 
 ![](https://i.imgur.com/J6rGAgL.png)
 
@@ -19,6 +19,7 @@
 1c. Press **Items** to **Open your Inventory**
 
 1d. Press **Retreat** to have a chance to flee your current enemy and face a new one.
+
 
 2. Fight/Battle Enemy after Enemy!
 
