@@ -21,6 +21,12 @@ All weapons have a set of four moves
 * A Medium to High Damage Move
 * A High Damage Move
 
+Quality of Weapons
+* Legendary (BaseAttackMultiplier = 4)
+* Epic (BaseAttackMultiplier = 3)
+* Rare (BaseAttackMultiplier = 2)
+* Normal (BaseAttackMultiplier = 1)
+
 Note: The Player and Enemies are given access to the same Weapon Pool
 
 ## Items
