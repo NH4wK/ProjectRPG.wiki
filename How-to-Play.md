@@ -24,8 +24,16 @@
 
 2. Fight/Battle Enemy after Enemy!
 
+![](https://i.imgur.com/VDrBrNi.png)
+
 -Every **10 Enemy Kills** opens up an option to face the **Boss**. When you beat the **Boss**, **you beat the game**.
+
+![](https://i.imgur.com/YKFSmKr.png)
+
+![](https://i.imgur.com/mxbJeXJ.png)
 
 -When defeating enemies, you gain 25% of their Stats. When being defeated by an Enemy, you die then, be revived into a weaker version of yourself (**Your stats are reduced by 10%**)
 
----------When **all of your Stats are 0**, you are **no longer able to be revived** and it's _**Game Over**_.
+--When **all of your Stats are 0**, you are **no longer able to be revived** and it's _**Game Over**_.
+
+![](https://i.imgur.com/4M3TFBD.png)
