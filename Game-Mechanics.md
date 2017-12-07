@@ -1,5 +1,27 @@
 (As of 12/6/2017)
 
+## Weapon System
+### Types of Weapons
+Strength Based Weapons (Weapon Damage is significantly affected by the Strength Stat)
+* WarHammer
+* Mace
+
+Strength / Dexterity Based Weapons (Weapon Damage is significantly affected by the Strength and Dexterity Stat)
+* Broadsword
+* Greatsword
+* Katana
+
+Strength / Intelligence Based Weapons (Weapon Damage is significantly affected by the Strength and Intelligence Stat)
+* Spell Tome
+* Staff
+
+All weapons have a set of four moves
+* A Low Damage Move
+* A Medium Damage Move
+* A Medium to High Damage Move
+* A High Damage Move
+
+
 ## Drop System
 -When an enemy is killed, items are dropped.
 * Chance to drop 1-3 Health Potions
