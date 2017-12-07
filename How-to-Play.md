@@ -37,9 +37,11 @@
 
 ![](https://i.imgur.com/YKFSmKr.png)
 
-![](https://i.imgur.com/mxbJeXJ.png)
-
 -When defeating enemies, you **gain 25% of their Stats**. When being defeated by an Enemy, you die then, be revived into a weaker version of yourself (**Your stats are reduced by 10%**)
+
+![](https://i.imgur.com/7w3WKqM.png)
+
+![](https://i.imgur.com/mxbJeXJ.png)
 
 --When **all of your Stats are 0**, you are **no longer able to be revived** and it's _**Game Over**_.
 
