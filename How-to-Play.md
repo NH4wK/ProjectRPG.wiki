@@ -7,7 +7,7 @@
 
 ***
 
-## Game
+# Game
 ![](https://i.imgur.com/XCQznRh.png)
 
 ### Gameplay
