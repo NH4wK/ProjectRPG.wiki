@@ -10,12 +10,18 @@
 ## Game
 ![](https://i.imgur.com/XCQznRh.png)
 1a. Press **Attack **to Open Weapon Attack Panel
+
 ![](https://i.imgur.com/J6rGAgL.png)
 1b. Press **Defend** to **take 50% Damage** from the Enemy
 
 1c. Press **Items** to **Open your Inventory**
+
 1d. Press **Retreat** to have a chance to flee your current enemy and face a new one.
+
 2. Fight/Battle Enemy after Enemy!
+
 -Every **10 Enemy Kills** opens up an option to face the **Boss**. When you beat the **Boss**, **you beat the game**.
+
 -When defeating enemies, you gain 25% of their Stats. When being defeated by an Enemy, you die then, be revived into a weaker version of yourself (**Your stats are reduced by 10%**)
+
 ---------When **all of your Stats are 0**, you are **no longer able to be revived** and it's _**Game Over**_.
