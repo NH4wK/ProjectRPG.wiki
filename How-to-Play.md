@@ -5,11 +5,9 @@
 2. Press "Roll" to roll randomized stats for your character. (Stats are able to adjusted to +/- 2 of the rolled value.)
 3. Press "Create" to proceed with the game.
 
+***
+
 ## Game
 ![](https://i.imgur.com/XCQznRh.png)
-
-Player Status Panel
-
-![](https://i.imgur.com/ZH1ChVf.png)
-
+1a. Press Attack to Open Weapon Attack Panel
 
