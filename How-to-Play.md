@@ -9,9 +9,11 @@
 
 ## Game
 ![](https://i.imgur.com/XCQznRh.png)
+
 1a. Press **Attack **to Open Weapon Attack Panel
 
 ![](https://i.imgur.com/J6rGAgL.png)
+
 1b. Press **Defend** to **take 50% Damage** from the Enemy
 
 1c. Press **Items** to **Open your Inventory**
