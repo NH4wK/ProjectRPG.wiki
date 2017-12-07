@@ -23,7 +23,14 @@ All weapons have a set of four moves
 
 ## Items
 ### Types of Items
+Health Potion
+* Restores 50% of the Player's Health Pool
 
+Mana Potion
+* Restores 50% of the Player's Mana Pool
+
+Weapon Restore Potion
+* Restores your equipped weapon ammo (Moves) to 100%.
 
 ## Item Drop System
 -When an enemy is killed, items are dropped.
