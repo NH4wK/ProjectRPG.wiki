@@ -27,8 +27,9 @@ Quality of Weapons
 * Rare (BaseAttackMultiplier = 2)
 * Normal (BaseAttackMultiplier = 1)
 
-Note: The Player and Enemies are given access to the same Weapon Pool
-Note: Element Types aren't considered into damage as of yet.
+Additional Weapon Notes
+* The Player and Enemies are given access to the same Weapon Pool
+* Element Types aren't considered into damage as of yet.
 
 ## Items
 ### Types of Items
