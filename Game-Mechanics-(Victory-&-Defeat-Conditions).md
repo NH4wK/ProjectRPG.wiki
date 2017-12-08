@@ -6,6 +6,9 @@
 
 ## Defeat Condition
 * When a player is killed, they are revived with a 10% decrease to all of their stats.
+
+![](https://i.imgur.com/mxbJeXJ.png)
+
 * When all of the player's stats reach 0, it's game over!
 
 ![](https://i.imgur.com/4M3TFBD.png)
