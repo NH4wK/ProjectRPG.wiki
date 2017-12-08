@@ -1,4 +1,23 @@
 (As of 12/7/2017)
+## Items
+### Types of Items
+Health Potion
+* Restores 50% of the Player's Health Pool
+
+Mana Potion
+* Restores 50% of the Player's Mana Pool
+
+Weapon Restore Potion
+* Restores your equipped weapon ammo (Moves) to 100%.
+
+## Item Drop System
+-When an enemy is killed, items are dropped.
+* Chance to drop 1-3 Health Potions
+* Chance to drop 1-3 Mana Potions
+* Drops a random weapon (Warhammer, Mace, Broadsword, Greatsword, Katana, Spell Tome, Staff)
+* Every 3 Kills drops a Weapon Restore Potion
+
+![](https://i.imgur.com/7w3WKqM.png)
 
 ## Weapon System
 ### Types of Weapons
@@ -31,23 +50,5 @@ Additional Weapon Notes
 * The Player and Enemies are given access to the same weapon pool
 * Element types aren't considered into damage as of yet.
 
-## Items
-### Types of Items
-Health Potion
-* Restores 50% of the Player's Health Pool
 
-Mana Potion
-* Restores 50% of the Player's Mana Pool
-
-Weapon Restore Potion
-* Restores your equipped weapon ammo (Moves) to 100%.
-
-## Item Drop System
--When an enemy is killed, items are dropped.
-* Chance to drop 1-3 Health Potions
-* Chance to drop 1-3 Mana Potions
-* Drops a random weapon (Warhammer, Mace, Broadsword, Greatsword, Katana, Spell Tome, Staff)
-* Every 3 Kills drops a Weapon Restore Potion
-
-![](https://i.imgur.com/7w3WKqM.png)
 
