@@ -3,17 +3,17 @@
 ## Weapon System
 ### Types of Weapons
 Strength Based Weapons (Weapon Damage is significantly affected by the Strength Stat)
-* WarHammer
-* Mace
+* WarHammer (Thunder)
+* Mace (Holy)
 
 Strength / Dexterity Based Weapons (Weapon Damage is significantly affected by the Strength and Dexterity Stat)
-* Broadsword
-* Greatsword
-* Katana
+* Broadsword (Normal)
+* Greatsword (Fire)
+* Katana (Wind)
 
 Strength / Intelligence Based Weapons (Weapon Damage is significantly affected by the Strength and Intelligence Stat)
 * Spell Tome
-* Staff
+* Staff 
 
 All weapons have a set of four moves
 * A Low Damage Move
