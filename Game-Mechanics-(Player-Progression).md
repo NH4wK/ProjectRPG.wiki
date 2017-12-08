@@ -1,3 +1,8 @@
+### Strength
+### Intelligence
+### Dexterity
+### Vitality
+
 ## Gaining More Stats (Strength, Intelligence, Dexterity, Vitality)
 ### Leveling Up
 * When a player levels up, they gain a 10% increase to all stats
