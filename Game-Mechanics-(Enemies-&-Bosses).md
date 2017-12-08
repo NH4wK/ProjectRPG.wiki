@@ -15,7 +15,7 @@ Additional Notes
 ![](https://i.imgur.com/SHmO2rf.png)
 
 ## Weapons
-* When an enemy is generate they are given a random weapon from the same weapon pool as the player.
+* When an enemy is generated, they are given a random weapon from the same weapon pool as the player.
 
 ## Stats
 * An enemies stats are rolled with a minimum of the Player's Stats and a maximum of 10% more of the Player's Stats. 
