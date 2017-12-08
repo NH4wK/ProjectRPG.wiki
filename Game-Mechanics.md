@@ -18,8 +18,8 @@ Strength / Intelligence Based Weapons (Weapon Damage is significantly affected b
 All weapons have a set of four moves
 * A Low Damage Move
 * A Medium Damage Move
-* A Medium to High Damage Move
 * A High Damage Move
+* A Very High Damage Move
 
 Quality of Weapons
 * Legendary (BaseAttackMultiplier = 4)
