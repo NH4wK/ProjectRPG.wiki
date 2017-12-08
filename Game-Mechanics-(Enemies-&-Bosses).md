@@ -1,3 +1,28 @@
 # Enemies
 ## Enemy Types
-* 
+* Normal
+* Fire
+* Ice
+* Undead
+* Demon
+* Raging Demon
+
+Additional Notes
+* Enemy Types and Weapon Types aren't considered into damage yet.
+
+# Enemy Generation
+
+## Weapons
+* When an enemy is generate they are given a random weapon from the same weapon pool as the player.
+
+## Stats
+* An enemies stats are rolled with a minimum of the Player's Stats and a maximum of 10% more of the Player's Stats. 
+
+# Boss Generation
+
+## Weapon
+* A boss is always given the same weapon (Deathhammer of Ra-Zakar (Legendary)) which is a higher damage version of a WarHammer weapon.
+
+## Stats
+* A bosses stats are set to Player Stats multiplied by 2.5.
+
