@@ -1,3 +1,4 @@
+## The Four Stats
 ### Strength
 ### Intelligence
 ### Dexterity
