@@ -20,6 +20,8 @@ Additional Notes
 ## Stats
 * An enemies stats are rolled with a minimum of the Player's Stats and a maximum of 10% more of the Player's Stats. 
 
+***
+
 # Boss Generation
 
 ![](https://i.imgur.com/aGQhaMA.png)
