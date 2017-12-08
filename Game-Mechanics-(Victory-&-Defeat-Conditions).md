@@ -1,5 +1,5 @@
 ## Victory Condition
-* When a player reaches a kill count of 10, a Boss Encounter is available. Engaging the dark energy will turn the enemy into a Boss.
+* Every 10 kills, a Boss Encounter is available. Engaging the dark energy will turn the enemy into a Boss.
 * By defeating a boss, you win the game!
 
 ![](https://i.imgur.com/YKFSmKr.png)
