@@ -11,7 +11,7 @@ Additional Notes
 * Enemy Types and Weapon Types aren't considered into damage yet.
 
 # Enemy Generation
-
+![](https://i.imgur.com/aGQhaMA.png)
 ## Weapons
 * When an enemy is generate they are given a random weapon from the same weapon pool as the player.
 
