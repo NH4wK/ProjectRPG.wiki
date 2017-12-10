@@ -6,6 +6,8 @@
 * Undead
 * Demon
 * Raging Demon
+* Spirit
+* Water
 
 Additional Notes
 * Enemy Types and Weapon Types aren't considered into damage yet.
