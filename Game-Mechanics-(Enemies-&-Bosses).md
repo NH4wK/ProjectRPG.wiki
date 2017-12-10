@@ -9,9 +9,6 @@
 * Spirit
 * Water
 
-Additional Notes
-* Enemy Types and Weapon Types aren't considered into damage yet.
-
 # Enemy Generation
 
 ![](https://i.imgur.com/SHmO2rf.png)
