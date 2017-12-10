@@ -38,7 +38,7 @@ Strength / Intelligence Based Weapons (Weapon Damage is significantly affected b
 * Fire Weapon against Ice Enemies (+15% of Enemy Max Health is done as additional damage.)
 * Holy Weapon against Undead / Demon / Raging Demon (+12% of Enemy Max Health is done as additional damage.)
 * Normal Weapon against Normal Enemies (+10% of Enemy Max Health is done as additional damage.)
-* Wind Weapon against Spirit Enemies (+12% of Enemy Max Health is done as additional damage.)
+* Wind Weapon against Spirit / Fire Enemies (+12% of Enemy Max Health is done as additional damage.)
 * Thunder Weapon against Water Enemies (+12% of Enemy Max Health is done as additional damage.)
 * Magic Weapon against All Enemies (+10% of Enemy Max Health is done as additional damage.)
 
